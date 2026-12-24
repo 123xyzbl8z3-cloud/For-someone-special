@@ -263,10 +263,7 @@
   // Launch / Replay Experience
   // -----------------------------------------------------------------------
   function beginExperience() {
-    if (window.ChristmasAudio) {
-      window.ChristmasAudio.unlock();
-      window.ChristmasAudio.resetMelody();
-    }
+    
     if (els.introOverlay) els.introOverlay.classList.add("fade-out");
     setWishCardVisible(false);
     setFirstGiftPromptVisible(false);
